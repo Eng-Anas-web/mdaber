@@ -1,0 +1,349 @@
+/* Small devices (sm) */
+@media (min-width: 640px) {
+  .contain {
+    padding: 11px;
+  }
+}
+
+/* Medium devices (md) */
+@media (min-width: 768px) {
+  .contain {
+    padding: 15px;
+    width: 95%;
+    margin: 0 auto;
+  }
+  .navacc p:last-child {
+    display: inline-block;
+  }
+  .sid {
+    display: inline-block;
+  }
+
+  .nav-img {
+    padding: 11px 16px;
+  }
+
+  .nav-img img {
+    width: 50px;
+  }
+
+  .nav-img p {
+    font-size: 1rem;
+  }
+
+  .main {
+    margin-right: 40px; /* مهم */
+  }
+
+  .cards {
+    margin: auto;
+    flex-direction: row;
+    margin-top: 25px;
+    width: 90%;
+    gap: 15px;
+  }
+  .card-head {
+    width: 95%;
+    padding: 40px;
+  }
+
+  .card-head p {
+    font-size: 0.9rem;
+  }
+  .card-head h1 {
+    font-size: 1.3rem;
+  }
+  .card-head h4 {
+    font-size: 0.9rem;
+  }
+
+  .headerr {
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  .container-main {
+    margin-right: 20px;
+    grid-template-columns: 2, 1fr;
+    gap: 15px;
+    grid-template-areas:
+      "secction-1  secction-5"
+      "secction-2 secction-2"
+      "secction-3 secction-6"
+      "secction-4 secction-7";
+  }
+
+  .secction-1 {
+    grid-area: secction-1;
+  }
+  .secction-2 {
+    grid-area: secction-2;
+  }
+  .secction-3 {
+    grid-area: secction-3;
+  }
+  .secction-4 {
+    grid-area: secction-4;
+  }
+  .secction-5 {
+    grid-area: secction-5;
+  }
+  .secction-6 {
+    grid-area: secction-6;
+  }
+  .secction-7 {
+    grid-area: secction-7;
+  }
+
+  .modern h3,
+  .textacc h3 {
+    font-size: 0.9rem;
+  }
+
+  .textacc p {
+    font-size: 0.8rem;
+  }
+
+  .pr,
+  .prs {
+    font-size: 0.8rem;
+  }
+
+  .view p {
+    font-size: 0.9rem;
+  }
+
+  .text-card-fatora h3 {
+    font-size: 1rem;
+  }
+  .text-card-fatora h5 {
+    font-size: 0.9rem;
+  }
+
+  .card-msrfat {
+    height: 96.5%;
+  }
+
+  .modern {
+    margin-top: 20px;
+  }
+
+  .dhal {
+    margin-top: 30px;
+  }
+
+  .mainLineHeight {
+    margin-top: 100px;
+  }
+
+  .text-card-top h1 {
+    font-size: 1.2rem;
+  }
+
+  .card-in-card-1 p,
+  .text-card-top p,
+  .text-macard p,
+  .text-macard h5,
+  .text-mzanya-1 p,
+  .text-mzanya-2 p,
+  .text-mzanya-2 h4 {
+    font-size: 0.7rem;
+    font-weight: bold;
+  }
+
+  .cardd-account {
+    height: 93.5%;
+  }
+
+  .text-card-account {
+    margin-top: 30px;
+    height: 25%;
+  }
+  .text-mzanya-1 h2 {
+    font-size: 0.9rem;
+  }
+
+  .card-mzanya {
+    height: 97.5%;
+    margin-top: 20px;
+  }
+
+  .card-mzanya-2 {
+    margin-top: 30px;
+    height: 15%;
+  }
+
+  .lineMain {
+    margin-top: 30px;
+  }
+}
+
+/* Large devices (lg) */
+@media (min-width: 1024px) {
+}
+
+/* Extra large devices (xl) */
+@media (min-width: 1280px) {
+  .sidebar {
+    width: 260px;
+  }
+  .sid {
+    padding: 15px 20px;
+  }
+
+  .sid-logo-nav {
+    padding: 15px 18px;
+    width: fit-content;
+  }
+  .sid-logo-nav img {
+    width: 25px;
+  }
+
+  .sid-text-logo h1 {
+    display: inline-block;
+  }
+  .sid-text-logo p {
+    display: inline-block;
+  }
+
+  .men-1 {
+    width: auto;
+    padding: 15px;
+  }
+
+  .men-1 p {
+    display: inline-block;
+  }
+  .men-2 {
+    width: auto;
+    padding: 15px;
+  }
+
+  .men-2 p {
+    display: inline-block;
+  }
+
+  .sidfast p {
+    display: inline-block;
+  }
+
+  .men-3:hover {
+    width: auto;
+  }
+
+  .men-3 p {
+    display: inline-block;
+  }
+
+  .main {
+    flex: 1;
+    padding: 20px;
+    margin-right: 230px;
+  }
+
+  .navbar {
+    width: 100%;
+  }
+
+  .cards {
+    margin-top: 20px;
+  }
+
+  .contain {
+    margin: 0 auto;
+  }
+
+  .cards {
+    margin: auto;
+    flex-direction: row;
+    margin-top: 35px;
+    width: 95%;
+    gap: 20px;
+  }
+  .card-head {
+    padding: 40px;
+  }
+
+  .card-head p {
+    font-size: 1.2rem;
+  }
+  .card-head h1 {
+    font-size: 2.5rem;
+  }
+  .card-head h4 {
+    font-size: 1.2rem;
+  }
+
+    .container-main {
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: auto auto auto auto;
+      grid-template-areas: 
+      "secction-1 secction-2 secction-2"
+      "secction-3 secction-2 secction-2"
+      "secction-4 secction-5 secction-7"
+      "secction-4  secction-6 secction-7";
+  }
+
+  .table{
+    height: 96%;
+  }
+
+    .modern h3,
+  .textacc h3 {
+    font-size: 1rem;
+  }
+
+  .textacc p {
+    font-size: 0.9rem;
+  }
+
+  .pr,
+  .prs {
+    font-size: 0.9rem;
+  }
+
+  .view p {
+    font-size: 1rem;
+  }
+
+  .text-card-fatora h3 {
+    font-size: 1.5rem;
+  }
+  .text-card-fatora h5 {
+    font-size: 1rem;
+  }
+
+  .text-card-top h1 {
+    font-size: 1.5rem;
+  }
+
+  .card-in-card-1 p,
+  .text-card-top p,
+  .text-macard p,
+  .text-macard h5,
+  .text-mzanya-1 p,
+  .text-mzanya-2 p,
+  .text-mzanya-2 h4 {
+    font-size: 0.9rem;
+  }
+
+
+  .text-card-account {
+    margin-top: 20px;
+  }
+  .text-mzanya-1 h2 {
+    font-size: 1rem;
+  }
+
+  .card-mzanya-2 {
+    margin-top: 25px;
+  }
+
+  .lineMain {
+    margin-top: 25px;
+  }
+
+}
+/* 2XL devices (2xl) */
+@media (min-width: 1536px) {
+}
